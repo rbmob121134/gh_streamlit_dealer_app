@@ -1,0 +1,28 @@
+# Virtual environment
+venv/
+Streamlit_Data_Application/
+Lib/
+Scripts/
+pyvenv.cfg
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+
+# IDE
+.vscode/
+.idea/
+
+# Environment variables
+.env
+.env.local
+
+# Streamlit
+.streamlit/secrets.toml
+
+# Data (optional)
+*.csv
+*.xlsx
+data/
